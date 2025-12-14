@@ -1,0 +1,17 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        access-empty: false
+        git:
+          uri: https://github.com/ShivaKumarSatakuri/app-config-repo
+          default-label: main
+          clone-on-start: true
+#          search-paths:      // search path not needed as we are using default root path
+#            - "{application}"
+#            - common
